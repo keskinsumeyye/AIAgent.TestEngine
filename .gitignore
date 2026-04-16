@@ -1,0 +1,19 @@
+# --- Build Output ---
+bin/
+obj/
+
+# --- Visual Studio & IDEs ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Packages ---
+*.nupkg
+# Restore NuGet packages locally, don't commit them
+**/packages/*
+!**/packages/build/
+
+# --- Environment Settings ---
+.env
